@@ -1,0 +1,2 @@
+method	expected_families	inferred_single_copy	correct_single_copy
+BLASTP reciprocal best-hit cliques	24	24	24

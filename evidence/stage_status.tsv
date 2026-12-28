@@ -1,0 +1,6 @@
+project	stage	status	scope
+P11	OrthoFinder_BLAST	FAIL	0/24 expected single-copy families; alternative search backend
+P11	BLASTP_RBH	PASS	24/24; reciprocal best-hit cliques, not OrthoFinder
+P11	MAFFT	PASS	24 groups aligned using BLASTP reciprocal best-hit cliques
+P11	gene_trees	PASS	24 inferred gene trees
+P11	IQ-TREE	PASS	Concatenated ML tree, 1000 ultrafast bootstraps; expected split True

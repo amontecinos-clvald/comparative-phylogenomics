@@ -1,0 +1,5 @@
+project	stage	status	scope
+P11	OrthoFinder	PARTIAL	0/24 expected single-copy families
+P11	MAFFT	SKIP	0 inferred groups aligned
+P11	gene_trees	SKIP	0 inferred gene trees
+P11	IQ-TREE	SKIP	Requires aligned inferred groups and executable

@@ -1,0 +1,2 @@
+aligned_groups	alignment_sites	expected_unrooted_split	observed_newick	expected_split_detected
+24	5280	AB|CD	(TAXON_A:0.0455931176,TAXON_B:0.0461296122,(TAXON_C:0.0416000075,TAXON_D:0.0402623403)100:0.4062113366);	True
